@@ -14,6 +14,15 @@ Cross compiling
 https://github.com/raspberrypi/tools
 ```
 
+```
+Done building jessie-armhf.
+
+ To CHANGE the golden image: sudo schroot -c source:jessie-armhf -u root
+ To ENTER an image snapshot: schroot -c jessie-armhf
+ To BUILD within a snapshot: sbuild -A -d jessie-armhf PACKAGE*.dsc
+ To BUILD for : sbuild -A -d jessie-armhf --host  PACKAGE*.dsc
+```
+
 # Configure
 
 ```
