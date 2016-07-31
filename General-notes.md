@@ -23,6 +23,8 @@ Done building jessie-armhf.
  To BUILD for : sbuild -A -d jessie-armhf --host  PACKAGE*.dsc
 ```
 
+`/var/lib/schroot/chroots/jessie-armhf` is directory
+
 # Configure
 
 ```
