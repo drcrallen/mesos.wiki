@@ -15,12 +15,12 @@ https://github.com/raspberrypi/tools
 ```
 
 ```
-Done building jessie-armhf.
+Done building rpi-armhf.
 
- To CHANGE the golden image: sudo schroot -c source:jessie-armhf -u root
- To ENTER an image snapshot: schroot -c jessie-armhf
- To BUILD within a snapshot: sbuild -A -d jessie-armhf PACKAGE*.dsc
- To BUILD for : sbuild -A -d jessie-armhf --host  PACKAGE*.dsc
+ To CHANGE the golden image: sudo schroot -c source:rpi-armhf -u root
+ To ENTER an image snapshot: schroot -c rpi-armhf
+ To BUILD within a snapshot: sbuild -A -d rpi-armhf PACKAGE*.dsc
+ To BUILD for : sbuild -A -d rpi-armhf --host  PACKAGE*.dsc
 ```
 
 `/var/lib/schroot/chroots/jessie-armhf` is directory
