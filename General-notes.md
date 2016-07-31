@@ -30,3 +30,8 @@ Done building jessie-armhf.
 ```
 PATH=$PATH:$HOME/src/rpi-tools/arm-bcm2708/gcc-linaro-arm-linux-gnueabihf-raspbian-x64/bin ../configure --host=arm-linux-gnueabihf --disable-java --disable-python --prefix=/usr/local/arm-linux-gnueabihf
 ```
+
+
+Resources
+---------------
+http://blog.haosdent.me/2016/04/24/mesos-on-arm/
