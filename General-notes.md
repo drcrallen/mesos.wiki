@@ -2,7 +2,7 @@ Getting libraries
 -------------------------------
 
 ```
-mk-sbuild --arch=armhf --debootstrap-mirror=http://archive.raspbian.org/raspbian jessie --debootstrap-no-check-gpg --name=rpi --debootstrap-include=tar,wget,git,autoconf,libtool,build-essential,python-dev,python-boto,libcurl4-nss-dev,libsasl2-dev,libsasl2-modules,maven,libapr1-dev,libsvn-dev
+mk-sbuild --arch=armhf --debootstrap-mirror=http://archive.raspbian.org/raspbian jessie --debootstrap-no-check-gpg --name=rpi --debootstrap-include=tar,wget,git,autoconf,libtool,build-essential,python-dev,python-boto,libcurl4-nss-dev,libsasl2-dev,libsasl2-modules,maven,libapr1-dev,libsvn-dev,automake
 ```
 
 Cross compiling
